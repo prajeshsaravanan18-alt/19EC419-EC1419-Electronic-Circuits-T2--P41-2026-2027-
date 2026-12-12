@@ -12,9 +12,13 @@
 
 
 ## circuit diagram
+<img width="720" height="1280" alt="image" src="https://github.com/user-attachments/assets/cc645a70-a557-4ecb-850b-c8aeb610b414" />
 
 ## graph
+<img width="720" height="1280" alt="image" src="https://github.com/user-attachments/assets/7514baa8-c275-48a9-b5cb-a88dd079585c" />
 
 ## calculation
+<img width="720" height="1280" alt="image" src="https://github.com/user-attachments/assets/1c4c9797-3171-4527-9182-226c2a5b9020" />
 
 ## result
+<img width="720" height="1280" alt="image" src="https://github.com/user-attachments/assets/6b732439-455e-411e-9838-effca01c91cc" />
